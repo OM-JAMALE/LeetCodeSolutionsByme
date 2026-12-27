@@ -26,6 +26,7 @@ dsa practice questions
 | [3665-twisted-mirror-path-count](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -56,6 +57,7 @@ dsa practice questions
 | [2747-count-zero-request-servers](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3842-toggle-light-bulbs](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -96,12 +98,14 @@ dsa practice questions
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2747-count-zero-request-servers](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2747-count-zero-request-servers) |
+| [3842-toggle-light-bulbs](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
