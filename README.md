@@ -46,6 +46,7 @@ dsa practice questions
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -101,6 +102,7 @@ dsa practice questions
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -141,6 +143,7 @@ dsa practice questions
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3894-traffic-signal-color](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
