@@ -27,6 +27,7 @@ dsa practice questions
 | [3693-climbing-stairs-ii](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -141,6 +142,7 @@ dsa practice questions
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
