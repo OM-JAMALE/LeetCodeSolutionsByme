@@ -23,6 +23,7 @@ dsa practice questions
 | [3331-find-subtree-sizes-after-changes](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3364-minimum-positive-sum-subarray) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -33,6 +34,7 @@ dsa practice questions
 | ------- |
 | [0118-pascals-triangle](https://github.com/OM-JAMALE/DSAbyOM/tree/master/0118-pascals-triangle) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3693-climbing-stairs-ii) |
 ## Matrix
@@ -112,6 +114,7 @@ dsa practice questions
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/OM-JAMALE/DSAbyOM/tree/master/0645-set-mismatch) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Counting Sort
 |  |
 | ------- |
@@ -154,4 +157,16 @@ dsa practice questions
 |  |
 | ------- |
 | [3331-find-subtree-sizes-after-changes](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3331-find-subtree-sizes-after-changes) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
