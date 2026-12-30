@@ -18,6 +18,7 @@ dsa practice questions
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1882-process-tasks-using-servers) |
 | [1929-concatenation-of-array](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2747-count-zero-request-servers) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -57,6 +58,7 @@ dsa practice questions
 | [0073-set-matrix-zeroes](https://github.com/OM-JAMALE/DSAbyOM/tree/master/0073-set-matrix-zeroes) |
 | [0645-set-mismatch](https://github.com/OM-JAMALE/DSAbyOM/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -120,6 +122,7 @@ dsa practice questions
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1267-count-servers-that-communicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -149,6 +152,7 @@ dsa practice questions
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/OM-JAMALE/DSAbyOM/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3331-find-subtree-sizes-after-changes) |
