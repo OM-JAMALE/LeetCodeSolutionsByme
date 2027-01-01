@@ -95,6 +95,7 @@ dsa practice questions
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/OM-JAMALE/DSAbyOM/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/OM-JAMALE/DSAbyOM/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
 |  |
@@ -174,4 +175,8 @@ dsa practice questions
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/OM-JAMALE/DSAbyOM/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/OM-JAMALE/DSAbyOM/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
